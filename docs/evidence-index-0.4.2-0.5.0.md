@@ -28,7 +28,7 @@
 |---|---|
 | 版本/日期 | 0.5.0 / 2026-10-28（`CHANGELOG.md`）；PyPI 上传 2026-11-12T10:00:44Z |
 | `__version__` | `0.5.0`（`src/ascend_quant_toolkit/__init__.py`） |
-| 发布 tag | `toolkit-v0.5.0` → commit `2eb0c5f18785b2eee25b525ad0f957f8a7ad3768`（当前 `origin/main`） |
+| 发布 tag | `toolkit-v0.5.0` → commit `2eb0c5f18785b2eee25b525ad0f957f8a7ad3768`（发布时固定提交） |
 | GitHub Release | id `442761073`，2026-11-12T09:59:48Z；`https://github.com/vLLM-HUST/vllm-ascend-quant-hust/releases/tag/toolkit-v0.5.0` |
 | 本地分支 | `feat/toolkit-0.5.0-qwen35-w4a8` @ `b93c073a60a1e6b28dc29c68b56358b8c8c27e88`（发布前分支） |
 | PyPI wheel | `ascend_quant_toolkit-0.5.0-py3-none-any.whl`，48,923 B，sha256 `ad3b320f8cbcabd4527eba0b7180808be7190cc0b4b1bb18636232cea3f6657f`，2026-11-12T10:00:44.436902Z |
@@ -72,7 +72,7 @@ Checkpoint 配方身份：
 ## 4. 指标数值的位置（本仓库不复制数值）
 
 按组织 benchmark-only evidence 策略，吞吐、PPL、任务分数、长上下文和长文本
-性能的数值、设备总量、评分器与原始记录统一放在 `vLLM-HUST/vllm-hust-benchmark`：
+性能的数值、设备总量、评分器与原始记录统一放在 `vLLM-HUST/llm-workloads-and-benchmarks`：
 
 | 内容 | 固定位置 |
 |---|---|
